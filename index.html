@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulário</title>
+  </head>
+  <body>
+    <main>
+      <!--A tag form serve para englobar tudo o que for relacionado ao nosso formulário-->
+
+      <!--Action é um atributo da tag FORM que vai definir para onde os dados serão enviados-->
+
+      <form action="">
+        <!--Fieldset é usado para agrupar elementos realacionados de um formulário- é o retangulo-->
+        <fieldset>
+          <!--Legend é usada para definir uma legenda para o fieldset-->
+          <legend>Dados pessoais:</legend>
+
+          <!-- Label: Etiqueta para ter impulso, especificar sobre o que é aquele campo-->
+          <!--Vários tipos de etiquetas(LABEL). ex: name, numbers,-->
+
+          <!--Input(Entrada) é a tag mais importante do formulário, ela especifica um campo onde o usuário vai inserir os dados.-->
+
+          <!--name: Nomes
+          email: Email
+          Date: Datas-->
+
+          <div>
+            <!--Campo para o nome-->
+
+            <label for="name">Nome completo:</label>
+            <input
+              type="text"
+              name="name"
+              id=""
+              placeholder="Digite seu nome"
+              required
+            />
+          </div>
+
+          <div>
+            <!--Campo para o Email-->
+            <label for="email">Email:</label>
+            <input
+              type="email"
+              name="Email"
+              id="Email"
+              placeholder="Seu melhor Email aqui"
+              required
+            />
+          </div>
+
+          <div>
+            <!--Campo para tipo de data-->
+
+            <label for="nascimento">Data de nascimento:</label>
+            <input type="date" name="data" id="data" />
+          </div>
+
+          <!--Campo para telefone-->
+          <div>
+            <label for="telemovel">Contacto:</label>
+            <input
+              type="tel"
+              name="telemovel"
+              id="telemovel"
+              placeholder="(XX) XXXXX-XXXX"
+              required
+              pattern="[0-9]{2} [0-9]{5}-[0-9]{4}"
+            />
+            <!-- 2 números que vai de 0 até 9; 1º Elemento:[0-9]{2}
+             5 numeros que vai de 0 até 9; 2º elemento[0-9]{5}
+             - (Se quiser o tracinho entre os números)
+             4 números que vai de 0-9; 3º elemento [0-9]{4}
+             Fica assim: (XX) XXXXX-XXXX
+             -->
+            <!--Não obrigatorio o uso do placeholder e pattern, por exemplo para mim.-->
+          </div>
+
+          <div>
+            <label for="estados">Estado:</label>
+
+            <!--Selecionar opções, e para cada opção criar um option-->
+            <select name="estado" id="estado">
+              <option value=""></option>
+              <option value="AC">AC</option>
+              <option value="SP">SP</option>
+              <option value="PE">PE</option>
+              <option value="RJ">RJ</option>
+              <option value="ESTRANGEIRO">ESTRANGEIRO</option>
+            </select>
+          </div>
+          <!--Type tipo do input-->
+          <!--Name: nome dado para o input-->
+          <!--Id: Identificação, utilizado para identificar quando for estilizar-->
+          <!--Placeholder:Texto que aparecerá dentro do input-->
+
+          <div>
+            <label for="password">Password</label>
+            <input
+              type="password"
+              name="password"
+              id="senha"
+              placeholder="Digite a sua senha"
+              required
+            />
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <input type="checkbox" name="novidades" id="novidades" checked />
+          <span>Quero rebecer novidades sobre a Langita</span>
+        </fieldset>
+
+        <fieldset>
+          <input type="checkbox" name="confirmacao" id="confirmacao" />
+          <!--O Checked é para deixar o checkbox já marcado, mas o cliente pode desmarcar-->
+          <span>Estou ciente que os dados cadatrados são verdadeiros</span>
+          <div>
+            <input type="radio" name="robo" id="robo" />
+            <label for="sim">Sou um robô</label>
+
+            <input type="radio" name="robo" id="robo" />
+            <label for="nao">Não sou um robô</label>
+
+            <!--Escolher 1 tipo de bolinha do radio
+Para cada opção digita o mesmo name
+Se o name for diferente, pode selecionar mais que uma opçãp-->
+          </div>
+        </fieldset>
+      </form>
+    </main>
+  </body>
+</html>
+
+<!--Como pôr limites de caracteres-->
